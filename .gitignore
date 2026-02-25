@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Odoo
+*.log
+*.db
+
+# Mac
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Temporary
+*.swp
